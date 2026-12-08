@@ -1,0 +1,236 @@
+(footprint "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-TL"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -4.95 0)
+		(layer "F.SilkS")
+		(uuid "f695e097-1163-422d-9b1e-8b5f9103de42")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-TL"
+		(at 0 4.95 0)
+		(layer "F.Fab")
+		(uuid "a7093798-bb0e-4ef9-806d-c57d1289e721")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e63bb391-96ce-4fe5-86ae-0d79db31f2a2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ccae52ae-f6ce-42fe-b9cd-60ac9bcad0ba")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C19077471"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8eed9a73-a8be-438d-a0ea-fefae577cdba")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.66 -0.3)
+		(end -0.66 0.3)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a6808cb1-9582-481b-be3c-8f763dc8133b")
+	)
+	(fp_line
+		(start -0.17 -1.46)
+		(end 0.65 -1.46)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e124b067-cfcc-41aa-8ef3-f525472cd140")
+	)
+	(fp_line
+		(start 0.65 -1.46)
+		(end 0.65 -0.8)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "48e0b205-7ba3-40fa-bfa2-73ba63b1c9c6")
+	)
+	(fp_line
+		(start 0.65 0.8)
+		(end 0.65 1.46)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c9b16bc5-18be-446e-ad09-c3b78283d388")
+	)
+	(fp_line
+		(start 0.65 0.8)
+		(end 0.65 1.46)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fe27bc62-8822-47d7-bba9-eafcb5954a5b")
+	)
+	(fp_line
+		(start 0.65 1.46)
+		(end -0.17 1.46)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bf79c558-15b6-47f8-8772-59349720e9c3")
+	)
+	(fp_line
+		(start 0.65 1.46)
+		(end 0.65 0.8)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "048025bc-909b-4967-95c8-20e95b915bcd")
+	)
+	(fp_circle
+		(center -1.2 -1.45)
+		(end -1.17 -1.45)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "fde57b4d-ef8a-4e0c-bc7f-6a2c733b06f6")
+	)
+	(fp_circle
+		(center -1.78 -0.89)
+		(end -1.65 -0.89)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill no)
+		(layer "Cmts.User")
+		(uuid "9fa5f07c-681b-4655-a003-e32bb2f5751c")
+	)
+	(fp_line
+		(start -0.65 -1.45)
+		(end 0.65 -1.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ee036211-973f-4d4e-af30-08b7a238585a")
+	)
+	(fp_line
+		(start -0.65 1.45)
+		(end -0.65 -1.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4785b663-8de0-4dda-acfc-f0a9d7d73845")
+	)
+	(fp_line
+		(start 0.65 -1.45)
+		(end 0.65 1.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8bbfb7ef-5088-436b-b3f0-358efe910f07")
+	)
+	(fp_line
+		(start 0.65 1.45)
+		(end -0.65 1.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "89b69169-9310-40a5-b1ff-546e1426380f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "3d820e2e-1fa6-468f-b9f4-a877ce2b6387")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.25 -0.95 90)
+		(size 0.7 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ca07abae-d061-4645-92f9-766d675799d4")
+	)
+	(pad "2" smd rect
+		(at -1.25 0.95 90)
+		(size 0.7 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "01b421be-7368-41f6-865f-8c2668f88e03")
+	)
+	(pad "3" smd rect
+		(at 1.25 0 90)
+		(size 0.7 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b999d13f-7a7b-4c48-8912-b240afa45d31")
+	)
+	(embedded_fonts no)
+	(model "easyeda2kicad.3dshapes/SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

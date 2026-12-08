@@ -2,3 +2,12 @@
 .playwright-cli
 docs/static/internals/ibom/
 docs/static/internals/kicanvas/
+
+# local scratch (agent working dir)
+.work/
+# KiCad autosave backups and per-machine editor state
+*-backups/
+*.kicad_prl
+# KiCad lock files (contain hostname/username)
+*.lck
+~*
