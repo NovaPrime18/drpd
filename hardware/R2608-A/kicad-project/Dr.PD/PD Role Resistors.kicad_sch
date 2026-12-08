@@ -6126,6 +6126,17 @@
 				)
 			)
 		)
+		(property "MPN" "SI2301CDS-T1-GE3"
+			(at 243.84 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f8610f3c-e651-429f-8191-25e8cc33e97b")
 		)
@@ -6143,16 +6154,7 @@
 				)
 			)
 		)
-	
-		(property "MPN" "SI2301CDS-T1-GE3"
-			(at 243.84 95.25 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 82.55 33.02 90)
@@ -6879,6 +6881,17 @@
 				)
 			)
 		)
+		(property "MPN" "SI2301CDS-T1-GE3"
+			(at 243.84 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6a4ac1a8-9e41-4da8-b79a-658bda7a13d3")
 		)
@@ -6896,16 +6909,7 @@
 				)
 			)
 		)
-	
-		(property "MPN" "SI2301CDS-T1-GE3"
-			(at 243.84 139.7 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 64.77 55.88 0)

@@ -6062,6 +6062,17 @@
 				)
 			)
 		)
+		(property "MPN" "USB4105-GF-A-060"
+			(at 251.46 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "12"
 			(uuid "0526a69a-7c4d-4202-ae02-495ae1bd9c79")
 		)
@@ -6112,16 +6123,7 @@
 				)
 			)
 		)
-	
-		(property "MPN" "USB4105-GF-A-060"
-			(at 251.46 54.61 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 191.77 54.61 0)
@@ -7606,6 +7608,17 @@
 				)
 			)
 		)
+		(property "MPN" "USB4105-GF-A-060"
+			(at 33.02 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "12"
 			(uuid "1a8c9e00-23d0-43f5-9719-e35eec253593")
 		)
@@ -7656,16 +7669,7 @@
 				)
 			)
 		)
-	
-		(property "MPN" "USB4105-GF-A-060"
-			(at 33.02 54.61 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 218.44 73.66 0)

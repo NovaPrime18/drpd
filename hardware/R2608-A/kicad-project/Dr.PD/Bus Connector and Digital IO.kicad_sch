@@ -6394,6 +6394,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C49304671"
+			(at 83.82 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "8fb5ccaa-47ed-42b9-9f9c-a14a9717700a")
 		)
@@ -6426,16 +6437,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C49304671"
-			(at 83.82 181.61 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 128.27 114.3 0)
@@ -10777,6 +10779,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C49304671"
+			(at 189.23 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "8fb5ccaa-47ed-42b9-9f9c-a14a9717700b")
 		)
@@ -10809,16 +10822,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C49304671"
-			(at 189.23 153.67 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Comparator:MCP6562")
 		(at 62.23 181.61 0)
@@ -10897,6 +10901,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C49304671"
+			(at 62.23 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "8fb5ccaa-47ed-42b9-9f9c-a14a9717700c")
 		)
@@ -10929,14 +10944,5 @@
 				)
 			)
 		)
-	
-		(property "LCSC Part" "C49304671"
-			(at 62.23 181.61 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 )
