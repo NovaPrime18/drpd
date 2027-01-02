@@ -16877,7 +16877,8 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 203.2 38.1 90)
+		(at 203.2 38.1 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16907,7 +16908,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 207.01 37.1348 0)
+			(at 199.39 37.1348 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
