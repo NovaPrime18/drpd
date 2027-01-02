@@ -63,7 +63,7 @@
           "min_clearance": 0.2,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.2,
           "thermal_relief_spoke_width": 0.5
@@ -159,7 +159,7 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.2,
+        "min_track_width": 0.15,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.005,
@@ -213,7 +213,12 @@
         }
       ],
       "track_widths": [
-        0.0
+        0.0,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        1.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -245,6 +250,10 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.5,
+          "drill": 0.3
         }
       ],
       "zones_allow_external_fillets": false
@@ -500,6 +509,243 @@
       "wire_dangling": "error"
     }
   },
+  "kicad_routing_tools": {
+    "power_widths": {
+      "+1V1": 0.3,
+      "+1V65": 0.3,
+      "+3V3": 0.5,
+      "+5V": 0.3,
+      "/Analog Monitor/VBUS_ISENSE": 0.3,
+      "/Analog Monitor/VBUS_SENSE_IN": 0.512,
+      "/Analog Monitor/VBUS_SENSE_OUT": 0.427,
+      "/Analog Monitor/VBUS_VSENSE_UNBUF": 0.3,
+      "/Bus Connector and Digital IO/DUT_CC1": 0.2,
+      "/Bus Connector and Digital IO/DUT_CC2": 0.2,
+      "/Digital Control/AVDD": 0.3,
+      "/Digital Control/VBUS_VSENSE": 0.3,
+      "/USB Ports/D-": 0.2,
+      "/USB Ports/VBUS_PROTECTED_USDS": 0.3,
+      "/VBUS_PROTECTED": 0.3,
+      "GND": 0.3,
+      "Net-(J3-Pin_2)": 0.427,
+      "Net-(Q202-S)": 0.3,
+      "Net-(Q204-S)": 0.3
+    },
+    "protected_nets": {
+      "/Digital Control/USB_D+": "diff-pair",
+      "/Digital Control/USB_D-": "diff-pair",
+      "/USB Ports/D+": "diff-pair",
+      "/USB Ports/D-": "diff-pair"
+    },
+    "qfn_lattice_parts": {
+      "U302": {
+        "lanes": 11,
+        "open": [],
+        "out": 11,
+        "sizes": {
+          "clearance": 0.2,
+          "track_width": 0.2,
+          "via_diameter": 0.6,
+          "via_drill": 0.3
+        },
+        "stubbed": []
+      },
+      "U401": {
+        "lanes": 6,
+        "open": [],
+        "out": 4,
+        "sizes": {
+          "clearance": 0.2,
+          "track_width": 0.2,
+          "via_diameter": 0.6,
+          "via_drill": 0.3
+        },
+        "stubbed": [
+          "/Bus Connector and Digital IO/DUT_CC2",
+          "/CC2_ROLE_SEL0"
+        ]
+      },
+      "U402": {
+        "lanes": 6,
+        "open": [],
+        "out": 5,
+        "rungs": [
+          {
+            "clearance": 0.2,
+            "members": [
+              "/Bus Connector and Digital IO/DUT_CC1"
+            ],
+            "nets": 1,
+            "track_width": 0.15,
+            "via_diameter": 0.5,
+            "via_drill": 0.3
+          }
+        ],
+        "sizes": {
+          "clearance": 0.2,
+          "track_width": 0.2,
+          "via_diameter": 0.6,
+          "via_drill": 0.3
+        },
+        "stubbed": [
+          "/CC1_ROLE_SEL_0"
+        ]
+      },
+      "U603": {
+        "lanes": 32,
+        "open": [
+          "/Digital Control/RUN"
+        ],
+        "out": 31,
+        "rungs": [
+          {
+            "clearance": 0.2,
+            "members": [
+              "/Analog Monitor/VBUS_ISENSE",
+              "/Bus Connector and Digital IO/DUT_CC_SEL",
+              "/Bus Connector and Digital IO/USDS_CC_EN",
+              "/Digital Control/CC_VSENSE",
+              "/Digital Control/DEV_STATUS",
+              "/Digital Control/SWCLK",
+              "/Digital Control/SWDIO",
+              "/Digital Control/USDS_CC_SEL",
+              "/Digital Control/VBUS_VSENSE",
+              "/Digital Control/XOUT",
+              "ADC_VREF"
+            ],
+            "nets": 11,
+            "track_width": 0.15,
+            "via_diameter": 0.5,
+            "via_drill": 0.3
+          }
+        ],
+        "sizes": {
+          "clearance": 0.2,
+          "track_width": 0.2,
+          "via_diameter": 0.6,
+          "via_drill": 0.3
+        },
+        "stubbed": []
+      }
+    },
+    "records_rev": 8,
+    "route_laps": [
+      {
+        "attackers": {},
+        "gained": [
+          "+1V1",
+          "+1V65",
+          "+3V3",
+          "+5V",
+          "/Analog Monitor/CC_VSENSE_BUF",
+          "/Analog Monitor/CC_VSENSE_UNBUF",
+          "/Analog Monitor/VBUS_ISENSE",
+          "/Analog Monitor/VBUS_SENSE_IN",
+          "/Analog Monitor/VBUS_VSENSE_UNBUF",
+          "/Bus Connector and Digital IO/CC_IN",
+          "/Bus Connector and Digital IO/CC_UNBUF",
+          "/Bus Connector and Digital IO/CC_UNBUF_USDS",
+          "/Bus Connector and Digital IO/CC_VOUT_REF",
+          "/Bus Connector and Digital IO/CC_VOUT_REF_BUF",
+          "/Bus Connector and Digital IO/CC_VREF",
+          "/Bus Connector and Digital IO/DUT_CC1",
+          "/Bus Connector and Digital IO/DUT_CC2",
+          "/Bus Connector and Digital IO/DUT_CC_SEL",
+          "/Bus Connector and Digital IO/USDS_CC1",
+          "/Bus Connector and Digital IO/USDS_CC2",
+          "/Bus Connector and Digital IO/USDS_CC_EN",
+          "/CC1_ROLE_SEL_0",
+          "/CC1_ROLE_SEL_1",
+          "/CC1_ROLE_SEL_2",
+          "/CC2_ROLE_SEL0",
+          "/CC2_ROLE_SEL1",
+          "/CC2_ROLE_SEL2",
+          "/CC_VSENSE_SEL_0",
+          "/CC_VSENSE_SEL_1",
+          "/CC_VSENSE_SEL_2",
+          "/Digital Control/AVDD",
+          "/Digital Control/CC1_VCONN_EN",
+          "/Digital Control/CC2_VCONN_EN",
+          "/Digital Control/CC_OUT",
+          "/Digital Control/CC_OUT_EN",
+          "/Digital Control/CC_VREF_PWM",
+          "/Digital Control/CC_VSENSE",
+          "/Digital Control/DEV_STATUS",
+          "/Digital Control/MPU_USB+",
+          "/Digital Control/MPU_USB-",
+          "/Digital Control/PGM",
+          "/Digital Control/RUN",
+          "/Digital Control/SWCLK",
+          "/Digital Control/SWDIO",
+          "/Digital Control/SYNC",
+          "/Digital Control/USB_D+",
+          "/Digital Control/USB_D-",
+          "/Digital Control/USDS_CC_SEL",
+          "/Digital Control/VBUS_EN",
+          "/Digital Control/VBUS_EN_USDS",
+          "/Digital Control/VBUS_VSENSE",
+          "/Digital Control/XIN",
+          "/Digital Control/XOUT",
+          "/PD Role Resistors/CC1_ROLE_1_5A",
+          "/PD Role Resistors/CC1_ROLE_3A",
+          "/PD Role Resistors/CC1_ROLE_DEFAULT",
+          "/PD Role Resistors/CC1_ROLE_EMARKER",
+          "/PD Role Resistors/CC1_ROLE_SINK",
+          "/PD Role Resistors/CC1_VCONN_EN_DRV",
+          "/PD Role Resistors/CC2_ROLE_1_5A",
+          "/PD Role Resistors/CC2_ROLE_3A",
+          "/PD Role Resistors/CC2_ROLE_DEFAULT",
+          "/PD Role Resistors/CC2_ROLE_EMARKER",
+          "/PD Role Resistors/CC2_ROLE_SINK",
+          "/PD Role Resistors/CC2_VCONN_EN_DRV",
+          "/PD Role Resistors/~{CC1_VCONN_EN}",
+          "/PD Role Resistors/~{CC2_VCONN_EN}",
+          "/SYNC_DRV",
+          "/USB Ports/D+",
+          "/USB Ports/VBUS_EN_DRV",
+          "/USB Ports/VBUS_EN_DRV_USDS",
+          "/USB Ports/~{VBUS_EN_PMOS}",
+          "ADC_VREF",
+          "Net-(C503-Pad1)",
+          "Net-(C506-Pad1)",
+          "Net-(LED601-A)",
+          "Net-(Q101-G)",
+          "Net-(Q201-D)",
+          "Net-(Q202-S)",
+          "Net-(Q203-D)",
+          "Net-(Q204-S)",
+          "Net-(Q501-G)",
+          "Net-(Q501-S)",
+          "Net-(Q502-Pad1)",
+          "Net-(Q503-B)",
+          "Net-(R101-Pad2)",
+          "Net-(R204-Pad1)",
+          "Net-(R211-Pad1)",
+          "Net-(R504-Pad2)",
+          "Net-(R608-Pad2)",
+          "Net-(R609-Pad2)",
+          "Net-(SW601-A)",
+          "Net-(SW602-A)",
+          "Net-(U304-REF)",
+          "Net-(U403-S)",
+          "Net-(U501A-+)",
+          "Net-(U605-REF)",
+          "Net-(USB601-CC1)",
+          "Net-(USB601-CC2)"
+        ],
+        "lost": [],
+        "verdict": "accept"
+      },
+      {
+        "attackers": {},
+        "gained": [
+          "/Digital Control/PGM"
+        ],
+        "lost": [],
+        "verdict": "accept"
+      }
+    ]
+  },
   "libraries": {
     "pinned_footprint_libs": [],
     "pinned_symbol_libs": []
@@ -528,6 +774,17 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.2,
+        "name": "3V3",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": -1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
       }
     ],
     "meta": {
@@ -535,7 +792,12 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "3V3",
+        "pattern": "+3V3"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {

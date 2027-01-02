@@ -1,0 +1,29 @@
+(version 1)
+
+(rule "P5V_J3_KO"
+	(constraint disallow track via)
+	(condition "A.intersectsArea('P5V_J3_KO') && A.NetName != 'Net-(J3-Pin_2)'"))
+
+(rule "P5V_Q204_S_KO"
+	(constraint disallow track via)
+	(condition "A.intersectsArea('P5V_Q204_S_KO') && A.NetName != 'Net-(Q204-S)'"))
+
+(rule "P5V_PROTECTED_KO"
+	(constraint disallow track via)
+	(condition "A.intersectsArea('P5V_PROTECTED_KO') && A.NetName != '/VBUS_PROTECTED'"))
+
+(rule "P5V_USDS_KO"
+	(constraint disallow track via)
+	(condition "A.intersectsArea('P5V_USDS_KO') && A.NetName != '/USB Ports/VBUS_PROTECTED_USDS'"))
+
+(rule "P5V_SENSE_IN_KO"
+	(constraint disallow track via)
+	(condition "A.intersectsArea('P5V_SENSE_IN_KO') && A.NetName != '/Analog Monitor/VBUS_SENSE_IN'"))
+
+(rule "P5V_Q202_S_KO"
+	(constraint disallow track via)
+	(condition "A.intersectsArea('P5V_Q202_S_KO') && A.NetName != 'Net-(Q202-S)'"))
+
+(rule "P5V_SENSE_OUT_KO"
+	(constraint disallow track via)
+	(condition "A.intersectsArea('P5V_SENSE_OUT_KO') && A.NetName != '/Analog Monitor/VBUS_SENSE_OUT'"))
